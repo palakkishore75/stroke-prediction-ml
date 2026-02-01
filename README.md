@@ -1,4 +1,4 @@
-# stroke-prediction-ml
+# Stroke Prediction Using Model Stacking (Ensemble) 
 
 The aim of the project is to build a machine learning model that can predict if an individual is likely to get a stroke or has a high probability of getting a stroke, thus making it a classic classification problem. 
 The approach however is quite different from an ordinary classification model.
